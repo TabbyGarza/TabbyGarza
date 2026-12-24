@@ -1,16 +1,20 @@
-## Hi there 👋
+# Good morning, I'm TabbyGarza ✌️
 
-<!--
-**TabbyGarza/TabbyGarza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder · English & Norwegian speaker
 
-Here are some ideas to get you started:
+**What are you interested in?**
+Mostly developer tooling, clean code and clean code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Learning Go and C#; Around Minneapolis, MN.
+
+**What do you do?**
+I'm a creative coder. There is always a bug. Based in Minneapolis, MN.
+
+**What do you work with?**
+TypeScript & React, TypeScript, React & Node.js, OCaml, PHP, R, Rust & WebAssembly.
+
+**Which languages do you speak?**
+Native Bulgarian, conversational Thai.
+
+_Thanks for reading — feel free to look around._
